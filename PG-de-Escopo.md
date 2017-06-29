@@ -16,9 +16,9 @@ José Rusemberg Tavares da Silva é o gerente do projeto. Sua autoridade é tota
 
 ### III – Organograma preliminar
 
-Equipe de Desenvolvimento | Gerente do Projeto | Patrocinador
+Equipe de Desenvolvimento | Gerente do Projeto | Patrocinador | Cliente
 -------- | -------- | --------
-Alexandre Ribeiro| José Rusemberg Tavares da Silva| Heremita Brasileiro Lira
+Alexandre Ribeiro| José Rusemberg Tavares da Silva| Heremita Brasileiro Lira | Corpo docente e discente do IFPB
 Eric Figueiredo|
 Francisco Braz|
 Thomas Ribeiro|
@@ -27,5 +27,13 @@ José Rusemberg|
 Wanderson Izidro|
 
 
+### IV – Time do projeto
 
+Alexandre Ribeiro|
+Eric Figueiredo|
+Francisco Braz|
+Thomas Ribeiro|
+José Ricardo|
+José Rusemberg|
+Wanderson Izidro|
 
