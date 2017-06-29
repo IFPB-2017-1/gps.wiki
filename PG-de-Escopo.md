@@ -39,3 +39,27 @@ José Ricardo|
 José Rusemberg|
 Wanderson Izidro|
 
+
+
+
+### VI - Descrição do projeto 
+
+O projeto consiste na criação de um sistema computacional que permita que a coordenação do Curso de TSI, professores, orientadores e alunos gerenciem suas atividades relacionadas ao desenvolvimento, apresentação e acompanhamento dos Trabalhos de Conclusão de Curso do IFPB.
+O projeto envolverá o diagnóstico do ambiente, as  compras de software e hardware, a criação de metodologia e a padronização de projetos.
+
+### VII - Objetivo do projeto
+
+Desenvolver o gerenciamento de projetos, através da criação de um sistema de controle das atividades dos TCC’s do IFPB, como pré-requisito da disciplina de Gerenciamento de Projetos de Software, ministrada pela professora Heremita Brasileiro Lira, tendo como prazo inicial 60 dias.
+
+### VIII - Justificativa do projeto 
+
+Inexistência de um sistema próprio para o propósito de gerência das atividades relacionadas aos Trabalhos de Conclusão de Curso do IFPB, apresentando alta demanda para o desenvolvimento de um sistema que automatize essas atividades, proporcionando maior segurança, velocidade e controle na alocação de recursos financeiros, humanos e tempo.
+
+### IX - Produto do projeto
+
+Sistema computacional de controle de agendamentos, apresentações e aprovações das propostas e dos Trabalhos de Conclusão de Curso do IFPB.
+
+### X - Expectativa do cliente
+
+Projeto em conformidade com o Termo de Abertura
+Projeto dentro do prazo e do orçamento previsto
