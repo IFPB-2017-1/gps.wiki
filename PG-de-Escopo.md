@@ -18,7 +18,7 @@ José Rusemberg Tavares da Silva é o gerente do projeto. Sua autoridade é tota
 
 Equipe de Desenvolvimento | Gerente do Projeto | Patrocinador
 -------- | -------- | --------
-Alexandre Ribeiro| blalba | bçlablbal
+Alexandre Ribeiro| José Rusemberg Tavares da Silva| Heremita Brasileiro Lira
 Eric Figueiredo|
 Francisco Braz|
 Thomas Ribeiro|
