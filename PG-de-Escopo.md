@@ -63,3 +63,31 @@ Sistema computacional de controle de agendamentos, apresentações e aprovaçõe
 
 Projeto em conformidade com o Termo de Abertura
 Projeto dentro do prazo e do orçamento previsto
+
+### XI - Fatores de sucesso do projeto
+
+Comunicação efetiva dentro do time
+Suporte permanente do patrocinador
+Apoio integral da Coordenação do curso de TSI
+Aprendizado de outras tecnologias para realização do ciclo completo no desenvolvimento do sistema
+
+### XII - Restrições
+
+O prazo é o final da disciplina de Gerenciamento de Projetos de Software (60 dias) 
+Dificuldades na obtenção de dados reais. Os dados, inicialmente, serão aleatórios
+Impossibilidade na contratação ou alocação de mais membros para equipe
+Licenças das tecnologias utilizadas
+
+### XIII - Premissas
+
+A comunicação dentro do time será feita através do Git Hub, através de um repositório compartilhado entre todos da equipe, inclusive a patrocinadora
+É necessário o apoio irrestrito de todos os envolvidos dentro da equipe
+Os membros do time terão dedicação parcial ao projeto, tendo em vista o envolvimento com outras atividades em outras disciplinas no Curso de TSI
+O time do projeto deverá ter conhecimento de Programação Orientada a Objetos, Banco de Dados, desenvolvimento de Sistemas Web, através de tecnologias como Servlets, JSP e JSF, Maven, entre outros.
+
+### XIV - Limites do Projeto e exclusões específicas
+
+O projeto não tem como objetivo administrar os projetos após sua implementação
+O projeto não tem como objetivo criar políticas e processos para projetos fora do departamento ou entre departamentos da organização.
+O projeto na contará com consultoria especifica, mas contará com professores do IFPB nas áreas especificas de desenvolvimento e gerenciamento de projetos, no sentido de complementar e adquirir novos conhecimentos.
+
