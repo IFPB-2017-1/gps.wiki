@@ -29,6 +29,8 @@ Wanderson Izidro|
 
 ### IV – Time do projeto
 
+Equipe
+-------- | 
 Alexandre Ribeiro|
 Eric Figueiredo|
 Francisco Braz|
