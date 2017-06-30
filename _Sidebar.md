@@ -2,4 +2,4 @@
 * Gestão do Projeto de Software
   - [Canvas](Canvas)
   - [Plano de Gerência de Escopo](PG-de-Escopo)
-  - Plano de Gerência de Tempo
+  - [Plano de Gerência de Tempo](PG-de-Tempo)
