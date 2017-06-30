@@ -8,5 +8,5 @@ Segue abaixo o gráfico de Gantt com as atividades cadastradas no *GitHub*. Para
 
 
 ![GanttLab Live](recursos/gantt.png)
-
+[Gráfico de Gantt](recursos/gantt.png)
 
