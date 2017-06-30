@@ -1,5 +1,5 @@
 * [Home](Home)
 * Gestão do Projeto de Software
-  - Canvas
+  - [Canvas](Canvas)
   - [Plano de Gerência de Escopo](PG-de-Escopo)
   - Plano de Gerência de Tempo
