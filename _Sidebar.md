@@ -3,3 +3,4 @@
   - [Canvas](Canvas)
   - [Plano de Gerência de Escopo](PG-de-Escopo)
   - [Plano de Gerência de Tempo](PG-de-Tempo)
+  - [Plano de Gerência de Recursos Humanos](PG-de-RH)
