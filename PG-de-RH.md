@@ -75,3 +75,13 @@ As necessidades de atualização do plano antes da primeira reunião da próxima
 ### Outros assuntos relacionados ao gerenciamento de RH do projeto não previstos neste plano
 
 Todas as solicitações não previstas neste plano deverão ser submetidas a qualquer membro da equipe e este repassará ao gerente para aprovação. Imediatamente após sua aprovação, deverão ser atualizados o plano de gerenciamento de RH com o devido registro das alterações efetivadas.
+
+#### REGISTRO DE ALTERAÇÕES
+Data       | Modificado por   | Descrição da mudança
+-----------|------------------|---------------------
+16/07/2017 | Wanderson Izidro |Publicação do PG de RH
+
+#### APROVAÇÕES
+gerente do projeto       | Assinatura       | Data 
+-------------------------|------------------|-----
+Francisco Braz           | Francisco        |17/07/2017
