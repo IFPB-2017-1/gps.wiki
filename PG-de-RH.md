@@ -82,6 +82,6 @@ Data       | Modificado por   | Descrição da mudança
 16/07/2017 | Wanderson Izidro |Publicação do PG de RH
 
 #### APROVAÇÕES
-gerente do projeto       | Assinatura       | Data 
+Gerente do projeto       | Assinatura       | Data 
 -------------------------|------------------|-----
 Francisco Braz           | Francisco        |17/07/2017
