@@ -23,7 +23,7 @@ Nº |      Nome        | Área   | e-mail | Telefone
 01 | Alexandre Ribeiro|  TI    |    ?   |  ?
 02 | José Rusemberg   |  TI    |    ?   |  ?
 03 | Eric Figueiredo  |  TI    |    ?   |  ?
-04 | Francisco Braz   |Gerente |franciscobmn1@gmail.com|  ?
+04 | Francisco Braz   |Gerente |franciscobmn1@gmail.com|(83)99816-0444
 05 | Thomas Ribeiro   |  TI    |thomas.ribeiro2392@gmail.com  |(83)98777-2616
 06 | José Ricardo     |  TI    |    ?   |  ?
 07 | Wanderson Izidro |  TI    |wandersonandrade60@gmail.com  |(83)99984-4886
