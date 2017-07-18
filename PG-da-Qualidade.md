@@ -16,6 +16,7 @@ I.	**************Descrição dos processos de gerenciamento da qualidade:*******
 * Prioridade 1 (um) – Mudanças significativas no projeto em que o gerente irá executar alterações no  front-end com autorização do patrocinador que irá confirmar as alterações.
 * Prioridade 2 (dois) – Mudanças significativas no layout do projeto adicionando uma nova funcionalidade que será autorizada pelo gerente do projeto com participação dos stakeholders contribuindo com as novas alterações.
 * Prioridade 3 (três) – Mudanças corretivas com a eliminação de bugs encontrados no projeto, a correção poderá ser realizada por qualquer integrante da equipe.
+
 **************III.	Sistema de controle de mudanças da qualidade:**************
 
 ![Fluxograma](https://lh6.googleusercontent.com/IMOyrGUFv6OwDorUezMMzE8pTcv1oFusDEXgVLtyS4ta-YZzNW6uxSNB775_CrvSpH6OZDSFwHeL_X8=w1366-h662)
