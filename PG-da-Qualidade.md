@@ -18,6 +18,8 @@ I.	**************Descrição dos processos de gerenciamento da qualidade:*******
 * Prioridade 3 (três) – Mudanças corretivas com a eliminação de bugs encontrados no projeto, a correção poderá ser realizada por qualquer integrante da equipe.
 **************III.	Sistema de controle de mudanças da qualidade:**************
 
+![Fluxograma](https://lh6.googleusercontent.com/IMOyrGUFv6OwDorUezMMzE8pTcv1oFusDEXgVLtyS4ta-YZzNW6uxSNB775_CrvSpH6OZDSFwHeL_X8=w1366-h662)
+
 ******************IV.	Frequência de avaliação dos requisitos de qualidade do projeto:******************
 Os requisitos da qualidade do projeto devem ser avaliados após a troca de gerente que é realizada semanalmente, na maioria das vezes, podendo estender o período conforme a necessidade.
 
