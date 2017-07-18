@@ -36,16 +36,10 @@ Todas as alterações em que não há previsão neste plano deverá ser discutid
              
 Data        | Modificado por  | Descrição da mudança
 ------------|-----------------|--------------------------
-  18/07/2017|Alexandre Ribeiro|Criação do PG da Qualidade                |    
+  18/07/2017|Alexandre Ribeiro|Criação do PG da Qualidade  
 
 
 
-[Data]|	[Responsável]|	[Descrição da mudança].
-[Data]|	[Responsável]|	[Descrição da mudança].
-
-
-APROVAÇÕES
-[Nome]
-
-[Cargo]	[Assinatura] 	Data
-[Data]
+### APROVAÇÕES
+Nome       | Cargo      | Data | Assinatura
+-----------|------------|------|-----------
