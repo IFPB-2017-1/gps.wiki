@@ -34,9 +34,9 @@ Todas as alterações em que não há previsão neste plano deverá ser discutid
 
 REGISTRO DE ALTERAÇÕES
 
-Data| Modificado por | Descrição da mudança
-----|----------------|---------------------
-    |                |    
+Data        | Modificado por  | Descrição da mudança
+------------|-----------------|--------------------------
+  18/07/2017|Alexandre Ribeiro|Criação do PG da Qualidade                |    
 
 
 
