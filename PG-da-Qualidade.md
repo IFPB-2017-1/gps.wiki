@@ -19,9 +19,11 @@ Prioridade 3 (três) – Mudanças corretivas com a eliminação de bugs encontr
 
 ******************IV.	Frequência de avaliação dos requisitos de qualidade do projeto:******************
 Os requisitos da qualidade do projeto devem ser avaliados após a troca de gerente que é realizada semanalmente, na maioria das vezes, podendo estender o período conforme a necessidade.
+
 ******************V.	Alocação financeira das mudanças nos requisitos de qualidade:******************
 As mudanças ocasionadas em razão da qualidade deverão utilizar os recursos do próprio projeto dentro dos limites estabelecidos pelo gerente do projeto.
 Caso ocorra mudanças de extrema urgência, o patrocinador deverá ser acionado em que será apresentado os custos daquela requisição.
+
 ******************VI.	Administração do plano de gerenciamento da qualidade:******************
 1.	Responsável pelo plano:
 1.	Alexandre Ribeiro do Nascimento, membro da equipe de execução do Projeto, será responsável direto pelo PG da Qualidade.
