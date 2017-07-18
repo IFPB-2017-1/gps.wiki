@@ -34,8 +34,8 @@ Todas as alterações em que não há previsão neste plano deverá ser discutid
 
 REGISTRO DE ALTERAÇÕES |
 -----------------------|
-Data|Modificado por|Descrição da mudança
-----|--------------|--------------------
+Data| Modificado por| Descrição da mudança
+
 
 [Data]|	[Responsável]|	[Descrição da mudança].
 [Data]|	[Responsável]|	[Descrição da mudança].
