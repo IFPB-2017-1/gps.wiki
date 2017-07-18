@@ -41,5 +41,6 @@ Data        | Modificado por  | Descrição da mudança
 
 
 ### APROVAÇÕES
-Nome       | Cargo      | Data | Assinatura
------------|------------|------|-----------
+Nome          | Cargo      | Data     | Assinatura
+--------------|------------|----------|-----------
+Francisco Braz|Gerente     |18/07/2017|
