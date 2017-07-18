@@ -6,16 +6,16 @@ Data: 28/06/2017
 
 I.	**************Descrição dos processos de gerenciamento da qualidade:**************
 
-1. 1.Definição de funcionalidades e atributos do Sistema de gerenciamento de  atividades do TCC.
-1. 2.Definição de normas, padrões e procedimentos os quais serão utilizados para comparar o que foi solicitado inicialmente com o que foi realizado durante o processo de execução do projeto.
-1. 3.Definição de uma lista de funcionalidades que serão aceitas ou recusadas pelo patrocinador.
-1. 4.Interação com os integrantes do projeto para definir quais mecanismos serão utilizados para garantir a qualidade dos artefatos gerados pelo projeto.
+1. Definição de funcionalidades e atributos do Sistema de gerenciamento de  atividades do TCC.
+1. Definição de normas, padrões e procedimentos os quais serão utilizados para comparar o que foi solicitado inicialmente com o que foi realizado durante o processo de execução do projeto.
+1. Definição de uma lista de funcionalidades que serão aceitas ou recusadas pelo patrocinador.
+1. Interação com os integrantes do projeto para definir quais mecanismos serão utilizados para garantir a qualidade dos artefatos gerados pelo projeto.
 
  II.	**************Priorização das mudanças nos quesitos de qualidade e respostas:**************
-Prioridade 0 (zero) – Mudanças urgentes na estrutura do projeto em que há uma alteração direta no back-end do projeto autorizada pelo gerente de projeto que entrará em contato com o Patrocinador para devida autorização.
-Prioridade 1 (um) – Mudanças significativas no projeto em que o gerente irá executar alterações no  front-end com autorização do patrocinador que irá confirmar as alterações.
-Prioridade 2 (dois) – Mudanças significativas no layout do projeto adicionando uma nova funcionalidade que será autorizada pelo gerente do projeto com participação dos stakeholders contribuindo com as novas alterações.
-Prioridade 3 (três) – Mudanças corretivas com a eliminação de bugs encontrados no projeto, a correção poderá ser realizada por qualquer integrante da equipe.
+* Prioridade 0 (zero) – Mudanças urgentes na estrutura do projeto em que há uma alteração direta no back-end do projeto autorizada pelo gerente de projeto que entrará em contato com o Patrocinador para devida autorização.
+* Prioridade 1 (um) – Mudanças significativas no projeto em que o gerente irá executar alterações no  front-end com autorização do patrocinador que irá confirmar as alterações.
+* Prioridade 2 (dois) – Mudanças significativas no layout do projeto adicionando uma nova funcionalidade que será autorizada pelo gerente do projeto com participação dos stakeholders contribuindo com as novas alterações.
+* Prioridade 3 (três) – Mudanças corretivas com a eliminação de bugs encontrados no projeto, a correção poderá ser realizada por qualquer integrante da equipe.
 **************III.	Sistema de controle de mudanças da qualidade:**************
 
 ******************IV.	Frequência de avaliação dos requisitos de qualidade do projeto:******************
