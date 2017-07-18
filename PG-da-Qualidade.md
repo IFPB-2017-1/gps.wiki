@@ -32,7 +32,8 @@ O plano de gerência da qualidade será atualizado após a entrega de cada relea
 ******************VII.	Outros assuntos relacionados ao gerenciamento da qualidade do projeto não previstos neste plano:******************
 Todas as alterações em que não há previsão neste plano deverá ser discutida em reunião com todos os membros da equipe, em caráter extraordinário. Após a reunião as alterações deverão ser inseridas neste plano, ou seja, atualizando-o.
 
-##REGISTRO DE ALTERAÇÕES                  
+##REGISTRO DE ALTERAÇÕES
+             
 Data        | Modificado por  | Descrição da mudança
 ------------|-----------------|--------------------------
   18/07/2017|Alexandre Ribeiro|Criação do PG da Qualidade                |    
