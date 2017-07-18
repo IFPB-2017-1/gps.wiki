@@ -27,7 +27,7 @@ Caso ocorra mudanças de extrema urgência, o patrocinador deverá ser acionado 
 
 ******************VI.	Administração do plano de gerenciamento da qualidade:******************
 1.	Responsável pelo plano:
-        * Alexandre Ribeiro do Nascimento, membro da equipe de execução do Projeto, será responsável direto pelo PG da Qualidade.
+       *  Alexandre Ribeiro do Nascimento, membro da equipe de execução do Projeto, será responsável direto pelo PG da Qualidade.
 2.	Frequência de atualização do plano de gerenciamento da qualidade:
 O plano de gerência da qualidade será atualizado após a entrega de cada release, recebendo críticas e sugestões dos stakeholders.
 ******************VII.	Outros assuntos relacionados ao gerenciamento da qualidade do projeto não previstos neste plano:******************
