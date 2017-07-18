@@ -1,14 +1,15 @@
-PLANO DE GERENCIAMENTO DA QUALIDADE
+## PLANO DE GERENCIAMENTO DA QUALIDADE
 Preparado por: Alexandre Ribeiro do Nascimento – Planejamento e Desenvolvimento
 Aprovado por: 
 Versão: 01
 Data: 28/06/2017
 
 I.	**************Descrição dos processos de gerenciamento da qualidade:**************
-1.Definição de funcionalidades e atributos do Sistema de gerenciamento de  atividades do TCC.
-2.Definição de normas, padrões e procedimentos os quais serão utilizados para comparar o que foi solicitado inicialmente com o que foi realizado durante o processo de execução do projeto.
-3.Definição de uma lista de funcionalidades que serão aceitas ou recusadas pelo patrocinador.
-4.Interação com os integrantes do projeto para definir quais mecanismos serão utilizados para garantir a qualidade dos artefatos gerados pelo projeto.
+
+1. 1.Definição de funcionalidades e atributos do Sistema de gerenciamento de  atividades do TCC.
+1. 2.Definição de normas, padrões e procedimentos os quais serão utilizados para comparar o que foi solicitado inicialmente com o que foi realizado durante o processo de execução do projeto.
+1. 3.Definição de uma lista de funcionalidades que serão aceitas ou recusadas pelo patrocinador.
+1. 4.Interação com os integrantes do projeto para definir quais mecanismos serão utilizados para garantir a qualidade dos artefatos gerados pelo projeto.
 
  II.	**************Priorização das mudanças nos quesitos de qualidade e respostas:**************
 Prioridade 0 (zero) – Mudanças urgentes na estrutura do projeto em que há uma alteração direta no back-end do projeto autorizada pelo gerente de projeto que entrará em contato com o Patrocinador para devida autorização.
