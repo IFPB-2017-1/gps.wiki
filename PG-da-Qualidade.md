@@ -33,7 +33,7 @@ O plano de gerência da qualidade será atualizado após a entrega de cada relea
 Todas as alterações em que não há previsão neste plano deverá ser discutida em reunião com todos os membros da equipe, em caráter extraordinário. Após a reunião as alterações deverão ser inseridas neste plano, ou seja, atualizando-o.
 
 REGISTRO DE ALTERAÇÕES |
------------------------|
+-----------------------|----------|----------
 Data| Modificado por| Descrição da mudança
 
 
