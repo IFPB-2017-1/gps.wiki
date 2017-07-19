@@ -41,7 +41,7 @@ Todas as alterações em que não há previsão neste plano deverá ser discutid
              
 Data        | Modificado por  | Descrição da mudança
 ------------|-----------------|--------------------------
-  18/07/2017|Alexandre Ribeiro|Criação do PG da Qualidade  
+  18/07/2017|Alexandre Ribeiro|Atualização do PG da Qualidade  
 
 
 
