@@ -20,7 +20,7 @@ Wanderson Izidro|
 
 Nº |      Nome        | Área   | e-mail | Telefone
 ---|------------------|--------|--------|--------
-01 | Alexandre Ribeiro|  TI    |    ?   |  ?
+01 | Alexandre Ribeiro|  TI    |alexandrepb@gmail.com   |  (83)98824-4215
 02 | José Rusemberg   |  TI    |rusembergpm_2006@hotmail.com  |(83) 9.8867-8746
 03 | Eric Figueiredo  |  TI    |    ?   |  ?
 04 | Francisco Braz   |Gerente |franciscobmn1@gmail.com|(83)99816-0444
