@@ -25,7 +25,7 @@ Nº |      Nome        | Área   | e-mail | Telefone
 03 | Eric Figueiredo  |  TI    |    ?   |  ?
 04 | Francisco Braz   |Gerente |franciscobmn1@gmail.com|(83)99816-0444
 05 | Thomas Ribeiro   |  TI    |thomas.ribeiro2392@gmail.com  |(83)98777-2616
-06 | José Ricardo     |  TI    |    ?   |  ?
+06 | José Ricardo     |  TI    |    zevatron@zevatron.com.br   |  (83)98858-1940
 07 | Wanderson Izidro |  TI    |wandersonandrade60@gmail.com  |(83)99984-4886
 
 ### Re-alocação de atividades entre membros do time
