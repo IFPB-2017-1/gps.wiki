@@ -1,1 +1,1 @@
-## Plano de Gerenciamento da Comunicação
+## PLANO DE GERENCIAMENTO DAS COMUNICAÇÕES
