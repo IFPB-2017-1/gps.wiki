@@ -23,7 +23,7 @@ estando incluído nessa categoria
 
 O projeto terá os seguintes eventos de comunicação:
 
-1. Reunião de Avaliação da equipe
+1. #### Reunião de Avaliação da equipe
   * Objetivo – Avaliar o desempenho do time do projeto, conforme previsto no plano de gerenciamento de RH, na categoria Avaliação de resultados. A pauta da última reunião conterá a avaliação final da equipe, quando todos os resultados do desempenho individual de cada membro do time, incluindo o gerente de projetos, serão encaminhados para o departamento de recursos humanos.
 
   * Metodologia – Reuniões individuais entre os integrantes do time do projeto para o preenchimento da avaliação de desempenho dos profissionais, conforme descrito no plano de RH.
@@ -38,7 +38,7 @@ O projeto terá os seguintes eventos de comunicação:
 
   * Local – Sala de estudos do IFPB ou via Hangout.
 
-  2. Reunião de Avaliação dos planos de projeto
+  2. #### Reunião de Avaliação dos planos de projeto
 
   * Objetivo – Avaliar a efetividade dos planos de gerenciamento do projeto, verificando se o que está estabelecido como regra no plano está sendo cumprido e se o plano precisa de atualização.
 
@@ -54,7 +54,7 @@ O projeto terá os seguintes eventos de comunicação:
 
   * Local – Sala de estudos IFPB ou via Hangout.
 
-3. Project Close out
+3. ####  Project Close out
 
   * Objetivo – Apresentar os resultados obtidos no projeto, bem como discutir as falhas e os problemas ocorridos de modo a fornecer base para o acúmulo de experiências sobre o projeto.
 
