@@ -18,3 +18,5 @@ estando incluído nessa categoria
 * Todas as informações do projeto devem ser atualizadas de modo constante no site do projeto.
 
 * Todas as solicitações de mudança no processo de comunicação devem ser feitas via Slack ou através de e-mail e aprovadas pelo gerente do projeto.
+
+### II - Eventos de comunicação
