@@ -38,4 +38,38 @@ O projeto terá os seguintes eventos de comunicação:
 
   * Local – Sala de estudos do IFPB ou via Hangout.
 
-  * Outros – Ata de reunião (com lista de presença) requerida.
+  2. Reunião de Avaliação dos planos de projeto
+
+  * Objetivo – Avaliar a efetividade dos planos de gerenciamento do projeto, verificando se o que está estabelecido como regra no plano está sendo cumprido e se o plano precisa de atualização.
+
+  * Metodologia – Reunião convencional, onde cada um dos responsáveis pelos planos apresenta os potenciais desvios e necessidades de atualização para os demais integrantes do time, que realizam comentários e sugestões até que o plano seja atualizado e aprovado pelo gerente do projeto.
+
+  * Responsável - Wanderson Izidro de Andrade, responsável pelo plano de gerenciamento das comunicações.
+
+  * Envolvidos – Todos os integrantes do time do projeto
+
+  * Frequência – No inicio de cada release.
+
+  * Duração – 30 min, Na mesma reunião de inicio da release.
+
+  * Local – Sala de estudos IFPB ou via Hangout.
+
+3. Project Close out
+
+  * Objetivo – Apresentar os resultados obtidos no projeto, bem como discutir as falhas e os problemas ocorridos de modo a fornecer base para o acúmulo de experiências sobre o projeto.
+
+  * Metodologia – Apresentação dos resultados pelo gerente do projeto, bem como discussão direta através de mapas mentais sobre todos as questões e melhorias possíveis para futuros projetos.
+
+  * Responsável - Wanderson Izidro, gerente do projeto.
+
+  * Envolvidos – Todos os envolvidos no time do projeto, patrocinador e convidados.
+
+  * Data e Horário – A definir.
+
+  * Duração – 30 min.
+
+  * Local – Laboratório 4 IFPB.
+
+### III - Cronograma dos eventos de comunicação
+
+...
