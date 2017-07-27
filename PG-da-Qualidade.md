@@ -10,6 +10,7 @@ I.	**************Descrição dos processos de gerenciamento da qualidade:*******
 1. Definição de normas, padrões e procedimentos os quais serão utilizados para comparar o que foi solicitado inicialmente com o que foi realizado durante o processo de execução do projeto.
 1. Definição de uma lista de funcionalidades que serão aceitas ou recusadas pelo patrocinador.
 1. Interação com os integrantes do projeto para definir quais mecanismos serão utilizados para garantir a qualidade dos artefatos gerados pelo projeto.
+1. Após cada entrega das Sprint do cliente tem um prazo de 48 horas para avaliar o artefato entregue e confirmar se estava de acordo com o previsto
 
  II.	**************Priorização das mudanças nos quesitos de qualidade e respostas:**************
 * Prioridade 0 (zero) – Mudanças urgentes na estrutura do projeto em que há uma alteração direta no back-end do projeto autorizada pelo gerente de projeto que entrará em contato com o Patrocinador para devida autorização.
