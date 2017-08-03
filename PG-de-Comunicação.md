@@ -94,6 +94,6 @@ Todos os eventos do projeto, com exceção do Project Close-out, deverão aprese
 
 ### V - Relatórios do projeto
 
-1. Modelo de Relatório de Estrutura Analítica do Projeto (EAP) (Ver no PG de Escopo)
+1. Modelo de Relatório de Estrutura Analítica do Projeto (EAP) - [Plano de Gerência de Escopo](PG-de-Escopo)
 
 2. Modelo de Gráfico de Gantt (Ver )
