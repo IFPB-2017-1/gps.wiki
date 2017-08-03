@@ -1,5 +1,4 @@
 ### Rodapé personalizado
 
-* link 1
-* link 2
+*  [Issues](PG-de-Comunicação)
 * link 3
