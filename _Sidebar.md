@@ -5,4 +5,4 @@
   - [Plano de Gerência de Tempo](PG-de-Tempo)
   - [Plano de Gerência de Recursos Humanos](PG-de-RH) 
   - [Plano de Gerência da Qualidade](PG-da-Qualidade)
-  - [Plano de Gerência da Comunicação](PG-de-Comunicação)
+  - [Plano de Gerência da Comunicação](PG-de-Comunicacao)
