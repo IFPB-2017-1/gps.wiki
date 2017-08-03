@@ -77,6 +77,11 @@ O projeto terá os seguintes eventos de comunicação:
 |1º Reunião 1º  release   |      08/6        |      --            |           --         |
 |2º Reunião 1º  release   |     22/06        |      --            |           --         |
 |3° Reunião 1º  release   |      --          |      06/7          |           --         |
+|1º Reunião 2º  release   |      --          |      20/07         |           --         |
+|2º Reunião 2º  release   |      --          |      27/07         |           --         |
+|1° Reunião 3º  release   |      --          |      --            |           03/08      |
+|2º Reunião 3º  release   |      --          |      --            |           10/08      |
+|3° Reunião 3º  release   |      --          |      --            |           17/08      |
 
 
 
