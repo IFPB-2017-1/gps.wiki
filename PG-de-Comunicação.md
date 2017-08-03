@@ -72,4 +72,14 @@ O projeto terá os seguintes eventos de comunicação:
 
 ### III - Cronograma dos eventos de comunicação
 
-...
+|  Evento de Comunicação  |    Junho         |      Julho         |       Agosto         |
+|:-----------------------:|:----------------:|:------------------:|:--------------------:|
+|1º Reunião 1º  release   |      08/6        |      --            |           --         |
+|2º Reunião 1º  release   |     22/06        |      --            |           --         |
+|3° Reunião 1º  release   |      --          |      06/7          |           --         |
+
+
+
+
+
+
