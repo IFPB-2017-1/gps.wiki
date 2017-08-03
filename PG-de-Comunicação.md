@@ -84,7 +84,16 @@ O projeto terá os seguintes eventos de comunicação:
 |3° Reunião 3º  release   |      --          |      --            |           17/08      |
 
 
+### IV - Atas de reunião
+Todos os eventos do projeto, com exceção do Project Close-out, deverão apresentar ata de reunião com, no mínimo, os seguintes dados:
+* Lista de presença
+* Pauta
+* Decisões tomadas
+* Pendências não solucionadas
+* Aprovações
 
+### V - Relatórios do projeto
 
+1. Modelo de Relatório de Estrutura Analítica do Projeto (EAP) (Ver no PG de Escopo)
 
-
+2. Modelo de Gráfico de Gantt (Ver )
