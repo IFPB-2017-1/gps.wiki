@@ -6,4 +6,4 @@
   - [Plano de Gerência de Recursos Humanos](PG-de-RH) 
   - [Plano de Gerência da Qualidade](PG-da-Qualidade)
   - [Plano de Gerência da Comunicação](PG-de-Comunicacao)
- - [Plano de Gerência da Aquisição](PG-de-Aquisicao)
+  - [Plano de Gerência da Aquisição](PG-de-Aquisicao)
