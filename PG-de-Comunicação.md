@@ -96,4 +96,6 @@ Todos os eventos do projeto, com exceção do Project Close-out, deverão aprese
 
 1. Modelo de Relatório de Estrutura Analítica do Projeto (EAP) - [Plano de Gerência de Escopo](PG-de-Escopo)
 
-2. Modelo de Gráfico de Gantt (Ver )
+2. Modelo de Gráfico de (Gantt) - [Plano de Gerência de Tempo](PG-de-Tempo)
+
+### VI - Outros assuntos relacionados ao gerenciamento das comunicações do projeto não previstos neste plano
