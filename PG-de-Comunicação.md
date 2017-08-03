@@ -83,6 +83,17 @@ O projeto terá os seguintes eventos de comunicação:
 |2º Reunião 3º  release   |      --          |      --            |           10/08      |
 |3° Reunião 3º  release   |      --          |      --            |           17/08      |
 
+|      Evento de Comunicação          |    Junho         |      Julho         |       Agosto         |
+|:-----------------------------------:|:----------------:|:------------------:|:--------------------:|
+|1º avaliação da equipe 1º  release   |     21/06        |      --            |           --         |
+|2º avaliação da equipe 1º  release   |      --          |      05/07         |           --         |
+|3° avaliação da equipe 1º  release   |      --          |      19/7          |           --         |
+|4º avaliação da equipe 2º  release   |      --          |      27/07         |           --         |
+|5º avaliação da equipe 2º  release   |      --          |      --            |           03/08      |
+|6° avaliação da equipe 3º  release   |      --          |      --            |           10/08      |
+|7º avaliação da equipe 3º  release   |      --          |      --            |           17/08      |
+|8° avaliação da equipe 3º  release   |      --          |      --            |           24/08      |
+
 
 ### IV - Atas de reunião
 Todos os eventos do projeto, com exceção do Project Close-out, deverão apresentar ata de reunião com, no mínimo, os seguintes dados:
