@@ -2,7 +2,7 @@
 
 Preparado por| Wanderson Izidro de Andrade - Membro/Gerente | Versão 01
 -------------|----------------------------------------------|----------
-Aprovado por | Wanderson Izidro                             |26/07/2017 
+Aprovado por | Alexandre Ribeiro                            |26/07/2017 
 
 ### I - Descrição dos processos de gerenciamento das comunicações
 
