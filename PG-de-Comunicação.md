@@ -99,3 +99,13 @@ Todos os eventos do projeto, com exceção do Project Close-out, deverão aprese
 2. Modelo de Gráfico de (Gantt) - [Plano de Gerência de Tempo](PG-de-Tempo)
 
 ### VI - Outros assuntos relacionados ao gerenciamento das comunicações do projeto não previstos neste plano
+
+#### REGISTRO DE ALTERAÇÕES
+Data       | Modificado por   | Descrição da mudança
+-----------|------------------|---------------------
+03/08/2017 | Wanderson Izidro |Publicação do PG de Comunicação
+
+#### APROVAÇÕES
+Gerente do projeto       | Assinatura       | Data 
+-------------------------|------------------|-----
+Alexandre Ribeiro        | _____________    |03/08/2017
