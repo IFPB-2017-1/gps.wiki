@@ -20,4 +20,11 @@ Aprovado por | Erick                                |16/08/2017
 
 * Todas as solicitações de verbas devem ser feitas por escrito ou através de e-mail, conforme descrito no plano de comunicações do projeto.
 
+### II - Frequência de avaliação do orçamento do projeto e das reservas gerenciais
+
+O orçamento do projeto deve ser atualizado e avaliado diariamente, sendo os resultados publicados no site do projeto e apresentados na reunião semanal prevista no plano de gerenciamento das comunicações.
+
+As reservas devem ser avaliadas semanalmente, e os resultados e saldo, apresentados na reunião semanal também prevista no plano de gerenciamento das comunicações.
+
+
 
