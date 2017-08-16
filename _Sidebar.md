@@ -7,3 +7,5 @@
   - [Plano de Gerência da Qualidade](PG-da-Qualidade)
   - [Plano de Gerência da Comunicação](PG-de-Comunicacao)
   - [Plano de Gerência da Aquisição](PG-de-Aquisicao)
+  - [Plano de Gerência de Custos](PG-de-Custos)
+  - [Plano de Gerência de Riscos](PG-de-Riscos)
