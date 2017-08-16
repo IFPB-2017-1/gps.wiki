@@ -1,0 +1,23 @@
+## PLANO DE GERENCIAMENTO DE CUSTOS
+
+Preparado por| Wanderson Izidro de Andrade - Membro | Versão 01
+-------------|--------------------------------------|----------
+Aprovado por | Erick                                |16/08/2017 
+
+### I - Descrição dos processos de gerenciamento de custos
+
+* A atualização do orçamento do projeto será realizada no Microsoft Office Project através da publicação no site do projeto do relatório de Acompanhamento do orçamento.
+
+* O gerenciamento de custos do projeto será realizado com base no orçamento previsto para o projeto (subdividido por tarefas e por recursos), bem como através do fluxo de caixa do projeto.
+
+* Somente serão contempladas pelo plano de gerenciamento de custos as despesas adicionais provenientes de compras e contratações externas. Os custos relativos ao pessoal e aos recursos internos não serão contabilizados no projeto.
+
+* Questões de caráter inflacionário e cambial serão desconsideradas dentro do período de tempo do projeto.
+
+* Todas as mudanças no orçamento inicialmente previstas para o projeto devem ser avaliadas e classificadas dentro do sistema de controle de mudanças de orçamento.
+
+* Serão consideradas mudanças orçamentárias apenas as medidas corretivas. Inovações e novas características do produto/projeto não serão abordadas pelo gerenciamento de custos e serão ignoradas.
+
+* Todas as solicitações de verbas devem ser feitas por escrito ou através de e-mail, conforme descrito no plano de comunicações do projeto.
+
+
