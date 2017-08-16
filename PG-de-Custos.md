@@ -26,5 +26,16 @@ O orçamento do projeto deve ser atualizado e avaliado diariamente, sendo os res
 
 As reservas devem ser avaliadas semanalmente, e os resultados e saldo, apresentados na reunião semanal também prevista no plano de gerenciamento das comunicações.
 
+### III - Reservas gerenciais
+
+Foi aprovada pelo patrocinador uma reserva gerencial total de R$ 20.000. As reservas gerenciais se subdividem em Reservas de Contingência e Outras reservas, que, juntamente com o orçamento do projeto, compõem o custo final do empreendimento.
+
+Reservas de Contingência – São reservas destinadas exclusivamente ao processo de gerenciamento de riscos, conforme descrito no plano de gerenciamento de riscos.
+
+Outras Reservas – São todas as reservas destinadas a outros eventos que não são contemplados como riscos do projeto.
+
+As reservas serão consumidas com base nas solicitações de mudanças provenientes dos outros planos e dentro da autonomia do gerente do projeto e do patrocinador.
+
+
 
 
