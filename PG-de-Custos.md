@@ -46,7 +46,6 @@ O gerente de projeto tem as seguintes autonomias quanto à utilização das rese
 |Gerente de projeto com aval do patrocinador | Até R$ 5.000            | Até 8.000      |
 |Somente o patrocinador                      | acima de R$ 5.000 e até o limite das reservas |Acima de R$ 10.000 e até o limite das reservas|
 
+Essa autonomia é por cada solicitação de mudanças proveniente dos outros planos, podendo o gerente de projeto consumir a reserva, desde que em diferentes solicitações.
 
-
-
-
+Com o fim das reservas, somente o patrocinador poderá solicitar e decidir sobre a criação de novas reservas conforme será apresentado a seguir neste plano.
