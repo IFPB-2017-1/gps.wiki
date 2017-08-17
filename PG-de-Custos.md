@@ -36,6 +36,17 @@ Outras Reservas – São todas as reservas destinadas a outros eventos que não 
 
 As reservas serão consumidas com base nas solicitações de mudanças provenientes dos outros planos e dentro da autonomia do gerente do projeto e do patrocinador.
 
+### IV - Autonomias
+
+O gerente de projeto tem as seguintes autonomias quanto à utilização das reservas:
+
+|                                                 |Reservas de Contingência | Outras Reservas
+|-------------------------------------------------|-------------------------|----------------|
+| Gerente de projeto isoladamente             | Até R$ 2.000            | Até 4.000      |
+|Gerente de projeto com aval do patrocinador | Até R$ 5.000            | Até 8.000      |
+|Somente o patrocinador                      | acima de R$ 5.000 e até o limite das reservas |Acima de R$ 10.000 e até o limite das reservas|
+
+
 
 
 
