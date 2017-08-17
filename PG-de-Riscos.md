@@ -88,8 +88,7 @@ Para ações prioritárias que estejam fora da alçada do gerente de projeto, ou
 O plano de gerenciamento de riscos será reavaliado mensalmente na primeira reunião mensal da equipe, juntamente com os outros PGs do projeto.
 Necessidades de atualização do plano antes da primeira reunião de CCB do projeto devem ser tratadas através dos procedimentos descritos no item Outros assuntos não previstos neste plano.
 
-## XII - Outros assuntos relacionados ao gerenciamento de riscos do
-projeto não previstos neste plano
+## XII - Outros assuntos relacionados ao gerenciamento de riscos do projeto não previstos neste plano
 Todas as solicitações relacionadas aos riscos do projeto não previstas neste plano deverão ser submetidas em uma reunião semanal da equipe ou através de um dos métodos de comunicação descritos no PG de comunicações do projeto. Imediatamente após sua aprovação deverão ser atualizadas no plano de gerenciamento de riscos com seu devido registro de alterações.
 
 #### REGISTRO DE ALTERAÇÕES
