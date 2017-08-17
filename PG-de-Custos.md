@@ -69,4 +69,14 @@ As necessidades de atualização do plano antes da primeira reunião de cada rel
 
 ### VII - Outros assuntos relacionados ao gerenciamento de custos do projeto não previstos neste plano
 
+Todas as solicitações não previstas neste plano deverão ser submetidas a qualquer membro da equipe e este repassará ao gerente para aprovação. Imediatamente após sua aprovação, deverão ser atualizados o plano de gerenciamento de custos com o devido registro das alterações efetivadas.
 
+#### REGISTRO DE ALTERAÇÕES
+Data       | Modificado por   | Descrição da mudança
+-----------|------------------|---------------------
+16/08/2017 | Wanderson Izidro |Publicação do PG de Custos
+
+#### APROVAÇÕES
+Gerente do projeto       | Assinatura       | Data 
+-------------------------|------------------|-----
+Erick                    | Erick Figueiredo |16/08/2017
