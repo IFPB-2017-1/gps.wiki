@@ -28,7 +28,7 @@ As reservas devem ser avaliadas semanalmente, e os resultados e saldo, apresenta
 
 ### III - Reservas gerenciais
 
-Foi aprovada pelo patrocinador uma reserva gerencial total de R$ 20.000. As reservas gerenciais se subdividem em Reservas de Contingência e Outras reservas, que, juntamente com o orçamento do projeto, compõem o custo final do empreendimento.
+Foi aprovada pela patrocinadora uma reserva gerencial total de R$ 20.000. As reservas gerenciais se subdividem em Reservas de Contingência e Outras reservas, que, juntamente com o orçamento do projeto, compõem o custo final do empreendimento.
 
 Reservas de Contingência – São reservas destinadas exclusivamente ao processo de gerenciamento de riscos, conforme descrito no plano de gerenciamento de riscos.
 
