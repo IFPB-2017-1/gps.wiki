@@ -49,3 +49,24 @@ O gerente de projeto tem as seguintes autonomias quanto à utilização das rese
 Essa autonomia é por cada solicitação de mudanças proveniente dos outros planos, podendo o gerente de projeto consumir a reserva, desde que em diferentes solicitações.
 
 Com o fim das reservas, somente o patrocinador poderá solicitar e decidir sobre a criação de novas reservas conforme será apresentado a seguir neste plano.
+
+### V - Alocação financeira das mudanças no orçamento
+As mudanças de caráter corretivo podem ser alocadas dentro das reservas gerenciais do projeto, na categoria Outras reservas, desde que dentro da alçada do gerente de projeto.
+
+Para mudanças corretivas prioritárias que estejam fora da alçada do gerente de projeto, ou quando não existe mais reserva gerencial disponível, deverá ser acionado o patrocinador, uma vez que o gerente de projeto não tem autonomia necessária para solicitar à diretoria da empresa um aumento nas reservas gerenciais.
+
+### VI - Administração do plano de gerenciamento de custos
+
+#### Responsável pelo plano
+* Wanderson Izidro, membro do time do projeto, será o responsável direto pelo plano de gerenciamento de custos.
+* Alexandre Ribeiro, membro do time do projeto, será suplente do responsável direto pelo plano de gerenciamento de custos.
+
+#### Frequência de atualização do plano de gerenciamento de custos
+
+O plano de gerenciamento de custos será reavaliado semanalmente na primeira reunião de cada release, juntamente com os outros planos de gerenciamento do projeto.
+
+As necessidades de atualização do plano antes da primeira reunião de cada release do projeto deverão ser tratadas através dos procedimentos descritos no item Outros assuntos não previstos neste plano.
+
+### VII - Outros assuntos relacionados ao gerenciamento de custos do projeto não previstos neste plano
+
+
